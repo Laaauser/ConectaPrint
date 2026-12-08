@@ -1,0 +1,77 @@
+514 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.9
+514 INFO: Python: 3.15.1
+540 INFO: Platform: Windows-11-10.0.26300-SP0
+540 INFO: Python environment: C:\Users\leon.lemos_saipos\AppData\Local\Programs\Python\Python315
+541 INFO: wrote C:\Users\leon.lemos_saipos\Downloads\conectaprint_v48 (1)\ConectaPrint.spec
+543 INFO: Removing temporary files and cleaning cache in C:\Users\leon.lemos_saipos\AppData\Local\pyinstaller
+1791 INFO: Module search paths (PYTHONPATH):
+['C:\\Users\\leon.lemos_saipos\\Downloads\\conectaprint_v48 (1)',
+ 'C:\\Users\\leon.lemos_saipos\\AppData\\Local\\Programs\\Python\\Python315\\python315.zip',
+ 'C:\\Users\\leon.lemos_saipos\\AppData\\Local\\Programs\\Python\\Python315\\DLLs',
+ 'C:\\Users\\leon.lemos_saipos\\AppData\\Local\\Programs\\Python\\Python315\\Lib',
+ 'C:\\Users\\leon.lemos_saipos\\AppData\\Local\\Programs\\Python\\Python315',
+ 'C:\\Users\\leon.lemos_saipos\\AppData\\Local\\Programs\\Python\\Python315\\Lib\\site-packages',
+ 'C:\\Users\\leon.lemos_saipos\\Downloads\\conectaprint_v48 (1)']
+2184 INFO: Appending 'datas' from .spec
+2186 INFO: checking Analysis
+2186 INFO: Building Analysis because Analysis-00.toc is non existent
+2186 INFO: Looking for Python shared library...
+2186 INFO: Using Python shared library: C:\Users\leon.lemos_saipos\AppData\Local\Programs\Python\Python315\python315.dll
+2186 INFO: Running Analysis Analysis-00.toc
+2186 INFO: Target bytecode optimization level: 0
+2186 INFO: Initializing module dependency graph...
+2188 INFO: Initializing module graph hook caches...
+2277 INFO: Analyzing modules for base_library.zip ...
+4257 INFO: Processing standard module hook 'hook-encodings.py' from 'C:\\Users\\leon.lemos_saipos\\AppData\\Local\\Programs\\Python\\Python315\\Lib\\site-packages\\PyInstaller\\hooks'
+5675 INFO: Processing standard module hook 'hook-math.py' from 'C:\\Users\\leon.lemos_saipos\\AppData\\Local\\Programs\\Python\\Python315\\Lib\\site-packages\\PyInstaller\\hooks'
+9429 INFO: Processing standard module hook 'hook-difflib.py' from 'C:\\Users\\leon.lemos_saipos\\AppData\\Local\\Programs\\Python\\Python315\\Lib\\site-packages\\PyInstaller\\hooks'
+9454 INFO: Processing standard module hook 'hook-heapq.py' from 'C:\\Users\\leon.lemos_saipos\\AppData\\Local\\Programs\\Python\\Python315\\Lib\\site-packages\\PyInstaller\\hooks'
+9648 INFO: Processing standard module hook 'hook-pickle.py' from 'C:\\Users\\leon.lemos_saipos\\AppData\\Local\\Programs\\Python\\Python315\\Lib\\site-packages\\PyInstaller\\hooks'
+13554 INFO: Caching module dependency graph...
+13576 INFO: Analyzing C:\Users\leon.lemos_saipos\Downloads\conectaprint_v48 (1)\app.py
+13747 INFO: Processing standard module hook 'hook-sysconfig.py' from 'C:\\Users\\leon.lemos_saipos\\AppData\\Local\\Programs\\Python\\Python315\\Lib\\site-packages\\PyInstaller\\hooks'
+13762 INFO: Processing standard module hook 'hook-_ctypes.py' from 'C:\\Users\\leon.lemos_saipos\\AppData\\Local\\Programs\\Python\\Python315\\Lib\\site-packages\\PyInstaller\\hooks'
+13927 INFO: Processing standard module hook 'hook-platform.py' from 'C:\\Users\\leon.lemos_saipos\\AppData\\Local\\Programs\\Python\\Python315\\Lib\\site-packages\\PyInstaller\\hooks'
+13960 INFO: Processing standard module hook 'hook-webbrowser.py' from 'C:\\Users\\leon.lemos_saipos\\AppData\\Local\\Programs\\Python\\Python315\\Lib\\site-packages\\PyInstaller\\hooks'
+14017 INFO: Processing standard module hook 'hook-xml.py' from 'C:\\Users\\leon.lemos_saipos\\AppData\\Local\\Programs\\Python\\Python315\\Lib\\site-packages\\PyInstaller\\hooks'
+14139 INFO: Processing standard module hook 'hook-customtkinter.py' from 'C:\\Users\\leon.lemos_saipos\\AppData\\Local\\Programs\\Python\\Python315\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+14167 INFO: Processing pre-find-module-path hook 'hook-tkinter.py' from 'C:\\Users\\leon.lemos_saipos\\AppData\\Local\\Programs\\Python\\Python315\\Lib\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+14172 INFO: TclTkInfo: initializing cached Tcl/Tk info...
+14527 INFO: Processing standard module hook 'hook-_tkinter.py' from 'C:\\Users\\leon.lemos_saipos\\AppData\\Local\\Programs\\Python\\Python315\\Lib\\site-packages\\PyInstaller\\hooks'
+14777 INFO: Processing pre-safe-import-module hook 'hook-packaging.py' from 'C:\\Users\\leon.lemos_saipos\\AppData\\Local\\Programs\\Python\\Python315\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+14782 INFO: SetuptoolsInfo: initializing cached setuptools info...
+15789 INFO: Processing pre-safe-import-module hook 'hook-typing_extensions.py' from 'C:\\Users\\leon.lemos_saipos\\AppData\\Local\\Programs\\Python\\Python315\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+17920 INFO: Processing module hooks (post-graph stage)...
+18103 INFO: Processing standard module hook 'hook-_tkinter.py' from 'C:\\Users\\leon.lemos_saipos\\AppData\\Local\\Programs\\Python\\Python315\\Lib\\site-packages\\PyInstaller\\hooks'
+18111 INFO: Performing binary vs. data reclassification (61 entries)
+18318 INFO: Looking for ctypes DLLs
+18374 WARNING: Ignoring AppKit.framework/AppKit imported from C:\Users\leon.lemos_saipos\AppData\Local\Programs\Python\Python315\Lib\site-packages\darkdetect\_mac_detect.py - only basenames are supported with ctypes imports!
+18454 INFO: Analyzing run-time hooks ...
+18455 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'C:\\Users\\leon.lemos_saipos\\AppData\\Local\\Programs\\Python\\Python315\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+18505 INFO: Including run-time hook 'pyi_rth__tkinter.py' from 'C:\\Users\\leon.lemos_saipos\\AppData\\Local\\Programs\\Python\\Python315\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+18545 INFO: Creating base_library.zip...
+18585 INFO: Looking for dynamic libraries
+19175 INFO: Extra DLL search directories (AddDllDirectory): []
+19175 INFO: Extra DLL search directories (PATH): []
+19841 INFO: Warnings written to C:\Users\leon.lemos_saipos\Downloads\conectaprint_v48 (1)\build\ConectaPrint\warn-ConectaPrint.txt
+19900 INFO: Graph cross-reference written to C:\Users\leon.lemos_saipos\Downloads\conectaprint_v48 (1)\build\ConectaPrint\xref-ConectaPrint.html
+20071 INFO: checking PYZ
+20072 INFO: Building PYZ because PYZ-00.toc is non existent
+20072 INFO: Building PYZ (ZlibArchive) C:\Users\leon.lemos_saipos\Downloads\conectaprint_v48 (1)\build\ConectaPrint\PYZ-00.pyz
+20374 INFO: Building PYZ (ZlibArchive) C:\Users\leon.lemos_saipos\Downloads\conectaprint_v48 (1)\build\ConectaPrint\PYZ-00.pyz completed successfully.
+20389 INFO: checking PKG
+20389 INFO: Building PKG because PKG-00.toc is non existent
+20389 INFO: Building PKG (CArchive) ConectaPrint.pkg
+22763 INFO: Building PKG (CArchive) ConectaPrint.pkg completed successfully.
+22767 INFO: Bootloader C:\Users\leon.lemos_saipos\AppData\Local\Programs\Python\Python315\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\runw.exe
+22767 INFO: checking EXE
+22767 INFO: Building EXE because EXE-00.toc is non existent
+22767 INFO: Building EXE from EXE-00.toc
+22767 INFO: Copying bootloader EXE to C:\Users\leon.lemos_saipos\Downloads\conectaprint_v48 (1)\dist\ConectaPrint.exe
+23094 INFO: Copying icon to EXE
+23233 INFO: Copying 0 resources to EXE
+23233 INFO: Embedding manifest in EXE
+23369 INFO: Appending PKG archive to EXE
+23598 INFO: Fixing EXE headers
+24252 INFO: Building EXE from EXE-00.toc completed successfully.
+24258 INFO: Build complete! The results are available in: C:\Users\leon.lemos_saipos\Downloads\conectaprint_v48 (1)\dist
