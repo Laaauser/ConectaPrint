@@ -1,7 +1,6 @@
 # ConectaPrint 6.18.25
 
 Ferramenta de campo para descobrir e reconfigurar o IP de impressoras termicas.
-Uso interno.
 
 ## Rodar
 
