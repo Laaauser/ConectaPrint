@@ -15,7 +15,7 @@ Impressora térmica sem IP conhecido é um problema recorrente em assistência t
 
 - **Descoberta por broadcast e unicast** — varredura por faixa no formato CIDR (`192.168.1.0/24`), inclusive para aparelho em outra sub-rede, desde que exista rota.
 - **Leitura e gravação** de IP, máscara e gateway direto no firmware de rede da impressora.
-- **Seis famílias de protocolo** reconhecidas automaticamente (ver tabela abaixo).
+- **Seis famílias de protocolo** reconhecidas automaticamente.
 - **Emulador de bancada** para testar a aplicação sem hardware físico.
 - **Verificação pós-gravação**: confirma se o aparelho respondeu no novo endereço antes de dar o serviço como concluído.
 - **Instalador de driver genérico** embutido, para deixar a impressora utilizável logo após a reconfiguração.
@@ -38,3 +38,37 @@ Impressora térmica sem IP conhecido é um problema recorrente em assistência t
 ```bash
 py -3 -m pip install -r requirements.txt
 py -3 app.py
+```
+
+Requisito único: `customtkinter>=5.2.2`.
+
+## Build do executável
+
+```bat
+build.bat
+```
+
+O script usa `ConectaPrint.spec` para empacotar `app.py` com as dependências do CustomTkinter coletadas via `collect_all`. Saída em `dist\ConectaPrint.exe` (modo `console=False`, UPX habilitado).
+
+## Estrutura
+
+| Arquivo | Responsabilidade |
+|---|---|
+| `app.py` | Interface gráfica (CustomTkinter), fluxo de telas e diálogos |
+| `nucleo.py` | Regras de rede, montagem e interpretação dos pacotes dos protocolos |
+| `emulador.py` | Emulador de impressora para testes sem hardware |
+| `winprint.py` | Integração com o spooler do Windows e driver genérico |
+| `verificar.py` | Verificação de conectividade e pós-gravação |
+| `protocolos_doc.py` | Geração da documentação técnica dos formatos de pacote |
+| `build.bat` / `ConectaPrint.spec` | Build do executável |
+| `LEIA-ME.md` | Manual técnico completo e histórico de correções por versão |
+
+## Notas de campo
+
+- O firewall do Windows precisa liberar as portas **UDP 6001** e **6144**, senão a resposta do Goldensky é descartada na entrada.
+- Em redes com mais de uma impressora, cada card carrega o MAC do próprio aparelho — não reaproveite a configuração entre máquinas.
+- Ao gravar, o app separa dois erros distintos: "nenhum pacote saiu" (rota/firewall) e "saiu mas não confirmou" (senha).
+
+## Documentação detalhada
+
+O histórico de correções, o formato binário dos pacotes (anúncio de 44 bytes e frame de configuração de 41 bytes) e os procedimentos de bancada estão em [`LEIA-ME.md`](./LEIA-ME.md).
